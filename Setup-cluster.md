@@ -70,3 +70,13 @@ chkconfig iptables off
 ```sh
 ssh root@beta0 'echo never > /sys/kernel/mm/redhat_transparent_hugepage/enabled'
 ```
+
+# Install Ambari
+```sh
+#!/bin/sh
+cd /etc/yum.repos.d/
+wget http://public-repo-1.hortonworks.com/ambari/centos6/1.x/updates/1.7.0/ambari.repo
+yum install ambari-server
+ambari-server setup
+ambari-server start
+```
