@@ -65,3 +65,8 @@ free
 /etc/init.d/iptables stop
 chkconfig iptables off
 ```
+
+# Disable thp
+```sh
+ssh root@beta0 'echo never > /sys/kernel/mm/redhat_transparent_hugepage/enabled'
+```
