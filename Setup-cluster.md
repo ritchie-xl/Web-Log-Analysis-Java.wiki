@@ -1,5 +1,11 @@
 This section contains all the scripts to fix the problems when install hadoop, Java JDK,etc
 
+# Setup password less ssh login
+```sh
+ssh-keygen
+cat ~/.ssh/id_rsa.pub | ssh root@beta0 'cat >> ~/.ssh/authorized_keys'
+```
+
 # Install Java JDK
 ```sh
 #!/bin/sh
