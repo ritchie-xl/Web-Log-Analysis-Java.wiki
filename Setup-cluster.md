@@ -1,0 +1,1 @@
+This section contains all the scripts to fix the problems when install hadoop, Java JDK,etc
