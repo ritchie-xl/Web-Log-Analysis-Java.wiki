@@ -2,11 +2,13 @@ This section contains all the scripts to fix the problems when install hadoop, J
 
 # Setup Password Less SSH Login
 ```sh
+#!/bin/sh
 ssh-keygen
 cat ~/.ssh/id_rsa.pub | ssh root@beta0 'cat >> ~/.ssh/authorized_keys'
 ```
 # Fix bad ownership of .ssh
 ```sh
+#!/bin/sh
 ssh ritchie@beta0
 cd /home/ritchie
 chmod go-w ~/
@@ -39,6 +41,7 @@ alternatives --set javac /opt/$javaFoler/bin/javac
 
 # Configure JAVA_HOME
 ```sh
+#!/bin/sh
 export JAVA_HOME=/opt/jdk1.7.0_72
 export JRE_HOME=/opt/jdk1.7.0_72/jre
 export PATH=$PATH:/opt/jdk1.7.0_72/bin:/opt/jdk1.7.0_72/jre/bin
@@ -54,4 +57,11 @@ dd if=/dev/zero of=/var/swap.img bs=1024k count=1000
 mkswap /var/swap.img
 swapon /var/swap.img
 free
+```
+# Disable iptables
+```sh
+#!/bin/sh
+/etc/init.d/iptables save
+/etc/init.d/iptables stop
+chkconfig iptables off
 ```
