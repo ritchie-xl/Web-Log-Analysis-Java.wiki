@@ -29,3 +29,15 @@ export JAVA_HOME=/opt/jdk1.7.0_72
 export JRE_HOME=/opt/jdk1.7.0_72/jre
 export PATH=$PATH:/opt/jdk1.7.0_72/bin:/opt/jdk1.7.0_72/jre/bin
 ```
+# Enable swap on nodes
+```sh
+#!/bin/sh
+free
+cd /var
+touch swap.img
+chmod 600 swap.img
+dd if=/dev/zero of=/var/swap.img bs=1024k count=1000
+mkswap /var/swap.img
+swapon /var/swap.img
+free
+```
