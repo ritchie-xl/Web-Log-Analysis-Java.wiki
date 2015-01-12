@@ -19,3 +19,7 @@ time mysqldump --defaults-file="."  --user=root --max_allowed_packet=1G --host=1
 `
 select use from mysql.user
 `
+# Add primary key to a exist table
+`
+alter table msgs add column msg_id int(10) unsigned primary key auto_increment;
+`
