@@ -2,6 +2,7 @@
 ```sql
 CREATE USER 'newuser'@'%' IDENTIFIED BY 'password';
 GRANT ALL PRIVILEGES ON * . * TO 'username'@'%';
+GRANT ALL PRIVILEGES ON * . * TO 'username'@'localhost';
 ```
 
 # Export Data using Bulk Export in Mysql
