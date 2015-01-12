@@ -13,3 +13,8 @@ Run time for the script was 1.6 sec for 1.2 Million records.
 `
 time mysqldump --defaults-file="."  --user=root --max_allowed_packet=1G --host=127.0.0.1 --port=3306 --default-character-set=utf8 "test" "messages" > mysqltest_messages1.dat
 `
+
+# Show users in MySQL
+`
+select use from mysql.user
+`
