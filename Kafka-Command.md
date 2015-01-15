@@ -1,7 +1,7 @@
 # Start Kafka Server
-```
+`
 bin/kafka-server-start.sh config/server.properties
-```
+`
 
 # Create Topic
 `
